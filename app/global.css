@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "uniwind";
+@import "heroui-native/styles";
+
+/*
+ * Path to the heroui-native lib inside node_modules relative to global.css.
+ * global.css is in app/, so we go up one level to reach node_modules.
+ */
+@source '../node_modules/heroui-native/lib';
